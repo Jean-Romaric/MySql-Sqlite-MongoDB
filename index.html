@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Présentation des Bases de Données</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0d6efd;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Présentation des Bases de Données</h1>
+    <p>MySQL - SQLite - MongoDB</p>
+</header>
+
+<nav>
+    <a href="#mysql">MySQL</a>
+    <a href="#sqlite">SQLite</a>
+    <a href="#mongodb">MongoDB</a>
+</nav>
+
+<section id="mysql">
+    <div class="card">
+        <h2>MySQL</h2>
+
+        <h3>Définition</h3>
+        <p>MySQL est un système de gestion de base de données relationnelle (SGBDR) utilisant le langage SQL.</p>
+
+        <h3>Caractéristiques</h3>
+        <ul>
+            <li>Base de données relationnelle</li>
+            <li>Multi-utilisateur et multi-thread</li>
+            <li>Optimisé pour la lecture rapide</li>
+            <li>Open source (GPL) et licence commerciale</li>
+        </ul>
+
+        <h3>Systèmes supportés</h3>
+        <p>Linux, Windows, macOS, Unix, etc.</p>
+
+        <h3>Langages compatibles</h3>
+        <p>PHP, Python, Java, C#, C++, Node.js, etc.</p>
+
+        <h3>Utilisation</h3>
+        <p>Très utilisé dans le développement web (LAMP, WAMP).</p>
+    </div>
+</section>
+
+<section id="sqlite">
+    <div class="card">
+        <h2>SQLite</h2>
+
+        <h3>Définition</h3>
+        <p>SQLite est une bibliothèque en C qui fournit une base de données relationnelle légère et embarquée.</p>
+
+        <h3>Caractéristiques</h3>
+        <ul>
+            <li>Pas de serveur</li>
+            <li>Stockage dans un seul fichier</li>
+            <li>Très léger</li>
+            <li>Domaine public</li>
+        </ul>
+
+        <h3>Systèmes supportés</h3>
+        <p>Android, iOS, Windows, macOS, Linux, etc.</p>
+
+        <h3>Langages compatibles</h3>
+        <p>Python, PHP, C, C++, Java, JavaScript, etc.</p>
+
+        <h3>Utilisation</h3>
+        <p>Applications mobiles, logiciels embarqués, stockage local.</p>
+    </div>
+</section>
+
+<section id="mongodb">
+    <div class="card">
+        <h2>MongoDB</h2>
+
+        <h3>Définition</h3>
+        <p>MongoDB est une base de données NoSQL orientée documents utilisant le format BSON.</p>
+
+        <h3>Caractéristiques</h3>
+        <ul>
+            <li>Base NoSQL</li>
+            <li>Stockage en documents JSON</li>
+            <li>Flexible (pas de schéma fixe)</li>
+            <li>Scalable (adaptée aux grandes applications)</li>
+        </ul>
+
+        <h3>Systèmes supportés</h3>
+        <p>Linux, Windows, macOS, etc.</p>
+
+        <h3>Langages compatibles</h3>
+        <p>Node.js, Python, Java, C#, PHP, Ruby, Go, etc.</p>
+
+        <h3>Utilisation</h3>
+        <p>Applications web modernes, API, Big Data.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 - Présentation réalisée par Jean
+</footer>
+
+</body>
+</html>
